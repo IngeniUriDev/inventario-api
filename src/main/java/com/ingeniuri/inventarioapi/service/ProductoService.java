@@ -3,6 +3,7 @@ package com.ingeniuri.inventarioapi.service;
 import com.ingeniuri.inventarioapi.dto.ProductoDTO;
 import com.ingeniuri.inventarioapi.entity.Categoria;
 import com.ingeniuri.inventarioapi.entity.Producto;
+import com.ingeniuri.inventarioapi.exception.ResourceNotFoundException;
 import com.ingeniuri.inventarioapi.repository.CategoriaRepository;
 import com.ingeniuri.inventarioapi.repository.ProductoRepository;
 import lombok.RequiredArgsConstructor;
@@ -19,7 +20,7 @@ public class ProductoService {
     public Producto crearProducto(ProductoDTO dto) {
         // 1. Verificar que la categoría exista en la BD
         Categoria categoria = categoriaRepository.findById(dto.getCategoriaId())
-                .orElseThrow(() -> new RuntimeException("Categoría no encontrada con ID: " + dto.getCategoriaId()));
+                .orElseThrow(() -> new ResourceNotFoundException("Categoría no encontrada con ID: " + dto.getCategoriaId()));
 
         // 2. Mapear DTO a Entidad
         Producto producto = new Producto();

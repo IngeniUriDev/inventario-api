@@ -9,5 +9,4 @@ public class InvnetarioApiApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(InvnetarioApiApplication.class, args);
 	}
-
 }

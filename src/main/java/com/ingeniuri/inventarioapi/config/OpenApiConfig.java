@@ -19,7 +19,7 @@ public class OpenApiConfig {
                         .contact(new Contact()
                                 .name("Uriel Rojas")
                                 .email("urielr.g.57@gmail.com")
-                                .url("https://github.com/TU_USUARIO/inventario-api"))
+                                .url("https://github.com/IngeniUriDev/inventario-api.git"))
                         .termsOfService("https://swagger.io/terms/")
                         .license(new io.swagger.v3.oas.models.info.License()
                                 .name("Apache 2.0")

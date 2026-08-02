@@ -7,18 +7,18 @@ API RESTful robusta y escalable para la gestión de productos, categorías y con
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-blue)
 ![Swagger](https://img.shields.io/badge/Swagger-OpenAPI-red)
 
-##  Descripción
+#  Descripción
 Este proyecto simula un sistema backend real para el control de inventarios. Permite crear, leer, actualizar y eliminar categorías y productos, validando reglas de negocio (como stock no negativo y precios mayores a cero) y manejando errores de forma global y profesional.
 
-## Tecnologías Utilizadas
-* **Lenguaje:** Java 17
+# Tecnologías Utilizadas
+* * *Lenguaje:** Java 17
 * **Framework:** Spring Boot 3.2 (Web, Data JPA, Validation)
 * **Base de Datos:** PostgreSQL 16
 * **ORM:** Hibernate / Spring Data JPA
 * **Documentación:** SpringDoc OpenAPI (Swagger)
 * **Herramientas:** Maven, Lombok, Git
 
-## Características Principales
+# Características Principales
 **Arquitectura en Capas:** Separación clara entre Controladores, Servicios, Repositorios y Entidades.
 **DTOs (Data Transfer Objects):** Seguridad y eficiencia en el transporte de datos.
 **Validaciones Automáticas:** Uso de `@Valid` y anotaciones de Jakarta Validation.
@@ -35,4 +35,4 @@ Este proyecto simula un sistema backend real para el control de inventarios. Per
 ### Pasos de instalación
 1. Clona el repositorio:
    ```bash
-   git clone https://github.com/TU_USUARIO/inventario-api.git
+   https://github.com/IngeniUriDev/inventario-api.git

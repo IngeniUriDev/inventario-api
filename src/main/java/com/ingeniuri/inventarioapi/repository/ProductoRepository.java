@@ -8,7 +8,7 @@ import java.util.List;
 @Repository
 public interface ProductoRepository extends JpaRepository<Producto, Long> {
 
-    // Spring Data JPA es mágico: lee el nombre del método y genera el SQL solo.
+    // Spring Data JPA: lee el nombre del método y genera el SQL solo.
     // Esto equivale a: SELECT * FROM productos WHERE categoria_id = ?
     List<Producto> findByCategoriaId(Long categoriaId);
 

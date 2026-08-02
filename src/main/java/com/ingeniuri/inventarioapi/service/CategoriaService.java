@@ -24,7 +24,7 @@ public class CategoriaService {
         return categoriaRepository.save(categoria);
     }
 
-    // Método para obtener todas las categorías
+    //Método para obtener todas las categorías
     public List<Categoria> obtenerTodas() {
         return categoriaRepository.findAll();
     }

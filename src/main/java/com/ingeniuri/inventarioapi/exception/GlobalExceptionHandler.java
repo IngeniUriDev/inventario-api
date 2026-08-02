@@ -22,7 +22,7 @@ public class GlobalExceptionHandler {
         return new ResponseEntity<>(body, HttpStatus.NOT_FOUND);
     }
 
-    // Si ocurre una validación de DTO (ej. precio negativo), devolvemos un 400
+    // Si ocurre una validación de DTO (por ejemplo precio negativo), devolvemos un 400
     @ExceptionHandler(org.springframework.web.bind.MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String, Object>> handleValidationExceptions(org.springframework.web.bind.MethodArgumentNotValidException ex) {
         Map<String, Object> body = new HashMap<>();

@@ -21,7 +21,7 @@ public class Producto {
     @Column(nullable = false, length = 100)
     private String nombre;
 
-    @Column(nullable = false, precision = 10, scale = 2) // Para dinero (ej: 99999999.99)
+    @Column(nullable = false, precision = 10, scale = 2) // Para dinero (ej: 9999.99)
     private BigDecimal precio;
 
     @Column(nullable = false)
